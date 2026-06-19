@@ -1,0 +1,12 @@
+[submodule "CSE"]
+	path = CSE
+	url = git@github.com:shivamhingorani/UW-CSE.git
+[submodule "ENTRE"]
+	path = ENTRE
+	url = git@github.com:shivamhingorani/UW-ENTRE.git
+[submodule "HCDE"]
+	path = HCDE
+	url = git@github.com:shivamhingorani/UW-HCDE.git
+[submodule "PHYS"]
+	path = PHYS
+	url = git@github.com:shivamhingorani/UW-PHYS.git
